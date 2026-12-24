@@ -30,12 +30,15 @@ nào chắc chắn chết và vì sao.
 của kho Sigma; họ ghi nhận đánh giá luật mang tính không chính thức, và nêu rõ đánh giá hiệu quả từng luật là ngoài
 phạm vi vì phụ thuộc triển khai
 ([Virkud et al. 2026](https://www.usenix.org/conference/usenixsecurity26/presentation/virkud)). Long và Evans
-phân tích theo thời gian sự tiến hoá của luật trong Sigma và Splunk Security Content
-([Long & Evans 2026](https://arxiv.org/abs/2605.05383)) (chưa đọc toàn văn). Dhananjeyan và U đo việc các loại
+phân tích theo thời gian sự tiến hoá của luật trong Sigma và Splunk Security Content và ghi nhận rằng tác động của
+nhiều lần sửa không thể suy ra chỉ từ văn bản luật nếu không biết schema và telemetry thực tế
+([Long & Evans 2026](https://arxiv.org/abs/2605.05383)). Dhananjeyan và U đo việc các loại
 trừ (exclusion) tích luỹ và tồn tại trong SigmaHQ qua chín năm
 ([Dhananjeyan & U 2026](https://arxiv.org/abs/2608.31062)); công trình chỉ dùng văn bản luật và lịch sử commit,
 không xét cấu hình thu thập. Uetz và cộng sự chỉ ra kẻ tấn công có thể né luật SIEM phổ biến và đề xuất phát hiện
-né tránh ([Uetz et al. 2024](https://arxiv.org/abs/2311.10197)) (chưa đọc toàn văn). Teuwen và cộng sự nghiên cứu
+né tránh; khi rà soát thủ công 292 luật process-creation, họ đánh giá 12 luật là hỏng
+([Uetz et al. 2024](https://arxiv.org/abs/2311.10197)). Không công trình nào trong số này kiểm tra luật có thể kích
+hoạt hay không với dữ liệu thực sự được thu, cũng không dùng phân tích tính thoả được. Teuwen và cộng sự nghiên cứu
 thiết kế luật IDS mạng ít nhiễu cho SOC
 ([Teuwen et al. 2025](https://doi.org/10.1145/3708821.3710823)) (chưa đọc toàn văn).
 
@@ -106,12 +109,11 @@ Nghiên cứu thuần phòng thủ, chỉ dùng dữ liệu và cấu hình côn
 - Virkud, A., Wang, G., Bates, A. (2026). Credible Threat Detection? Measuring Contribution Dynamics and Quality
   Control in a Crowdsourced Threat Detection Ecosystem. *USENIX Security 2026*.
   https://www.usenix.org/conference/usenixsecurity26/presentation/virkud
-- Long, M., Evans, D. (2026). Evolution of Log-Based Detection Rules in Public Repositories. arXiv:2605.05383
-  (chưa đọc toàn văn).
+- Long, M., Evans, D. (2026). Evolution of Log-Based Detection Rules in Public Repositories. arXiv:2605.05383.
 - Dhananjeyan, S., U, K. (2026). The Exclusion Ratchet: False-Positive Suppression Accumulates and Persists in
   Detection Rule Repositories. arXiv:2608.31062.
 - Uetz, R., Herzog, M., Hackländer, L., Schwarz, S., Henze, M. (2024). You Cannot Escape Me: Detecting Evasions of
-  SIEM Rules in Enterprise Networks. *USENIX Security 2024*. arXiv:2311.10197 (chưa đọc toàn văn).
+  SIEM Rules in Enterprise Networks. *USENIX Security 2024*. arXiv:2311.10197.
 - Teuwen, K. T. W., Mulders, T., Zambon, E., Allodi, L. (2025). Ruling the Unruly: Designing Effective, Low-Noise Network Intrusion Detection Rules
   for Security Operations Centers. *ASIA CCS 2025*, 1428–1441. https://doi.org/10.1145/3708821.3710823 (chưa đọc toàn văn).
 - Al-Shaer, E., Hamed, H., Boutaba, R., Hasan, M. (2005). Conflict classification and analysis of distributed
