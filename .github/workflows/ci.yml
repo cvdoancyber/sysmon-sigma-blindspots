@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests
+      - run: python -m pytest -q
+
+  reproduce:
+    # Re-run the whole study from the pinned sources and require the committed numbers, byte for byte.
+    runs-on: ubuntu-latest
+    needs: test
+    env:
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e ".[dev]"
+      - run: sh scripts/fetch_data.sh
+      - run: python -m blindspots experiment --out results --workers 4
+      - run: python -m blindspots report
+      - name: Results are reproducible
+        # every number: the JSON and CSV results and every document generated from them (figures are redrawn
+        # but, being images, may differ by a byte across matplotlib and FreeType versions, so are not compared)
+        run: git diff --stat --exit-code -- results docs/RESULTS.md docs/PATCHES.md README.md

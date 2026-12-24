@@ -1,0 +1,716 @@
+{
+ "by_event_id": {
+  "1": 1598,
+  "10": 259322,
+  "11": 6855,
+  "12": 114764,
+  "13": 66583,
+  "14": 1,
+  "15": 76,
+  "17": 327,
+  "18": 1661,
+  "19": 4,
+  "2": 643,
+  "20": 4,
+  "21": 4,
+  "22": 715,
+  "23": 2023,
+  "24": 33,
+  "25": 1,
+  "255": 6,
+  "26": 194,
+  "28": 140,
+  "3": 4746,
+  "4": 3,
+  "5": 1353,
+  "6": 1,
+  "7": 79590,
+  "8": 350,
+  "9": 2936
+ },
+ "configs": {
+  "ionstorm": {
+   "alerts_kept": 1449,
+   "alerts_kept_pct": 24.01,
+   "by_event_id": {
+    "1": 1598,
+    "10": 91,
+    "11": 2556,
+    "12": 2955,
+    "13": 3384,
+    "15": 21,
+    "17": 127,
+    "18": 3,
+    "19": 3,
+    "20": 2,
+    "21": 3,
+    "22": 366,
+    "25": 1,
+    "255": 6,
+    "3": 2141,
+    "4": 3,
+    "5": 1343,
+    "6": 1,
+    "7": 499,
+    "8": 2
+   },
+   "by_static_status": {
+    "covered": {
+     "alerts": 69,
+     "kept": 69,
+     "rules": 27
+    },
+    "dead": {
+     "alerts": 182,
+     "kept": 0,
+     "rules": 3
+    },
+    "partial": {
+     "alerts": 5785,
+     "kept": 1380,
+     "rules": 207
+    }
+   },
+   "events_kept": 15105,
+   "events_kept_pct": 2.78,
+   "rules_firing": 182,
+   "rules_firing_pct": 76.79,
+   "validation": {
+    "covered_rules_losing_alerts": [],
+    "dead_rules_with_kept_alerts": []
+   }
+  },
+  "ionstorm+all": {
+   "alerts_kept": 2949,
+   "alerts_kept_pct": 48.86,
+   "alerts_recovered": 1500,
+   "by_event_id": {
+    "1": 1598,
+    "10": 1571,
+    "11": 2556,
+    "12": 2955,
+    "13": 3384,
+    "15": 21,
+    "17": 127,
+    "18": 3,
+    "19": 3,
+    "20": 2,
+    "21": 3,
+    "22": 366,
+    "23": 17,
+    "25": 1,
+    "255": 6,
+    "26": 139,
+    "3": 2141,
+    "4": 3,
+    "5": 1343,
+    "6": 1,
+    "7": 499,
+    "8": 2
+   },
+   "events_added": 1636,
+   "events_added_pct": 10.83,
+   "events_kept": 16741,
+   "events_kept_pct": 3.08,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 1,
+   "revived_rules_firing_in_reference": 1,
+   "rules_firing": 185,
+   "rules_firing_pct": 78.06
+  },
+  "ionstorm+high": {
+   "alerts_kept": 1449,
+   "alerts_kept_pct": 24.01,
+   "alerts_recovered": 0,
+   "by_event_id": {
+    "1": 1598,
+    "10": 91,
+    "11": 2556,
+    "12": 2955,
+    "13": 3384,
+    "15": 21,
+    "17": 127,
+    "18": 3,
+    "19": 3,
+    "20": 2,
+    "21": 3,
+    "22": 366,
+    "25": 1,
+    "255": 6,
+    "26": 139,
+    "3": 2141,
+    "4": 3,
+    "5": 1343,
+    "6": 1,
+    "7": 499,
+    "8": 2
+   },
+   "events_added": 139,
+   "events_added_pct": 0.92,
+   "events_kept": 15244,
+   "events_kept_pct": 2.8,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 0,
+   "revived_rules_firing_in_reference": 0,
+   "rules_firing": 182,
+   "rules_firing_pct": 76.79
+  },
+  "modular": {
+   "alerts_kept": 2086,
+   "alerts_kept_pct": 34.56,
+   "by_event_id": {
+    "1": 502,
+    "10": 1528,
+    "11": 1521,
+    "12": 317,
+    "13": 2069,
+    "15": 38,
+    "17": 142,
+    "18": 38,
+    "19": 3,
+    "2": 12,
+    "20": 2,
+    "21": 3,
+    "22": 324,
+    "255": 6,
+    "3": 1410,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "7": 1246,
+    "8": 93
+   },
+   "by_static_status": {
+    "dead": {
+     "alerts": 167,
+     "kept": 0,
+     "rules": 3
+    },
+    "partial": {
+     "alerts": 5869,
+     "kept": 2086,
+     "rules": 234
+    }
+   },
+   "events_kept": 9279,
+   "events_kept_pct": 1.71,
+   "rules_firing": 192,
+   "rules_firing_pct": 81.01,
+   "validation": {
+    "covered_rules_losing_alerts": [],
+    "dead_rules_with_kept_alerts": []
+   }
+  },
+  "modular+all": {
+   "alerts_kept": 2088,
+   "alerts_kept_pct": 34.59,
+   "alerts_recovered": 2,
+   "by_event_id": {
+    "1": 502,
+    "10": 1528,
+    "11": 1521,
+    "12": 317,
+    "13": 2073,
+    "15": 38,
+    "17": 142,
+    "18": 38,
+    "19": 3,
+    "2": 12,
+    "20": 2,
+    "21": 3,
+    "22": 324,
+    "255": 6,
+    "3": 1410,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "7": 1246,
+    "8": 93
+   },
+   "events_added": 4,
+   "events_added_pct": 0.04,
+   "events_kept": 9283,
+   "events_kept_pct": 1.71,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 1,
+   "revived_rules_firing_in_reference": 1,
+   "rules_firing": 193,
+   "rules_firing_pct": 81.43
+  },
+  "modular+high": {
+   "alerts_kept": 2088,
+   "alerts_kept_pct": 34.59,
+   "alerts_recovered": 2,
+   "by_event_id": {
+    "1": 502,
+    "10": 1528,
+    "11": 1521,
+    "12": 317,
+    "13": 2073,
+    "15": 38,
+    "17": 142,
+    "18": 38,
+    "19": 3,
+    "2": 12,
+    "20": 2,
+    "21": 3,
+    "22": 324,
+    "255": 6,
+    "3": 1410,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "7": 1246,
+    "8": 93
+   },
+   "events_added": 4,
+   "events_added_pct": 0.04,
+   "events_kept": 9283,
+   "events_kept_pct": 1.71,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 1,
+   "revived_rules_firing_in_reference": 1,
+   "rules_firing": 193,
+   "rules_firing_pct": 81.43
+  },
+  "modular-excl": {
+   "alerts_kept": 4309,
+   "alerts_kept_pct": 71.39,
+   "by_event_id": {
+    "1": 1073,
+    "10": 27844,
+    "11": 5060,
+    "12": 3073,
+    "13": 51031,
+    "14": 1,
+    "15": 76,
+    "17": 142,
+    "18": 455,
+    "19": 4,
+    "2": 642,
+    "20": 4,
+    "21": 4,
+    "22": 324,
+    "255": 6,
+    "26": 22,
+    "3": 4492,
+    "4": 3,
+    "6": 1,
+    "7": 79169,
+    "8": 93
+   },
+   "by_static_status": {
+    "covered": {
+     "alerts": 15,
+     "kept": 15,
+     "rules": 3
+    },
+    "dead": {
+     "alerts": 165,
+     "kept": 0,
+     "rules": 2
+    },
+    "partial": {
+     "alerts": 5856,
+     "kept": 4294,
+     "rules": 232
+    }
+   },
+   "events_kept": 173519,
+   "events_kept_pct": 31.9,
+   "rules_firing": 227,
+   "rules_firing_pct": 95.78,
+   "validation": {
+    "covered_rules_losing_alerts": [],
+    "dead_rules_with_kept_alerts": []
+   }
+  },
+  "modular-excl+all": {
+   "alerts_kept": 4309,
+   "alerts_kept_pct": 71.39,
+   "alerts_recovered": 0,
+   "by_event_id": {
+    "1": 1073,
+    "10": 27844,
+    "11": 5060,
+    "12": 3073,
+    "13": 51213,
+    "14": 1,
+    "15": 76,
+    "17": 142,
+    "18": 455,
+    "19": 4,
+    "2": 642,
+    "20": 4,
+    "21": 4,
+    "22": 324,
+    "255": 6,
+    "26": 22,
+    "3": 4492,
+    "4": 3,
+    "6": 1,
+    "7": 79169,
+    "8": 93
+   },
+   "events_added": 182,
+   "events_added_pct": 0.1,
+   "events_kept": 173701,
+   "events_kept_pct": 31.93,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 0,
+   "revived_rules_firing_in_reference": 0,
+   "rules_firing": 227,
+   "rules_firing_pct": 95.78
+  },
+  "modular-excl+high": {
+   "alerts_kept": 4309,
+   "alerts_kept_pct": 71.39,
+   "alerts_recovered": 0,
+   "by_event_id": {
+    "1": 1073,
+    "10": 27844,
+    "11": 5060,
+    "12": 3073,
+    "13": 51213,
+    "14": 1,
+    "15": 76,
+    "17": 142,
+    "18": 455,
+    "19": 4,
+    "2": 642,
+    "20": 4,
+    "21": 4,
+    "22": 324,
+    "255": 6,
+    "26": 22,
+    "3": 4492,
+    "4": 3,
+    "6": 1,
+    "7": 79169,
+    "8": 93
+   },
+   "events_added": 182,
+   "events_added_pct": 0.1,
+   "events_kept": 173701,
+   "events_kept_pct": 31.93,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 0,
+   "revived_rules_firing_in_reference": 0,
+   "rules_firing": 227,
+   "rules_firing_pct": 95.78
+  },
+  "neo23x0": {
+   "alerts_kept": 2951,
+   "alerts_kept_pct": 48.89,
+   "by_event_id": {
+    "1": 924,
+    "10": 2837,
+    "11": 272,
+    "12": 370,
+    "13": 3834,
+    "15": 19,
+    "17": 43,
+    "18": 7,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "255": 6,
+    "3": 1336,
+    "4": 3,
+    "5": 21,
+    "7": 2,
+    "8": 94
+   },
+   "by_static_status": {
+    "covered": {
+     "alerts": 14,
+     "kept": 14,
+     "rules": 2
+    },
+    "dead": {
+     "alerts": 183,
+     "kept": 0,
+     "rules": 4
+    },
+    "partial": {
+     "alerts": 5839,
+     "kept": 2937,
+     "rules": 231
+    }
+   },
+   "events_kept": 10004,
+   "events_kept_pct": 1.84,
+   "rules_firing": 190,
+   "rules_firing_pct": 80.17,
+   "validation": {
+    "covered_rules_losing_alerts": [],
+    "dead_rules_with_kept_alerts": []
+   }
+  },
+  "neo23x0+all": {
+   "alerts_kept": 2969,
+   "alerts_kept_pct": 49.19,
+   "alerts_recovered": 18,
+   "by_event_id": {
+    "1": 924,
+    "10": 2837,
+    "11": 272,
+    "12": 370,
+    "13": 3836,
+    "15": 19,
+    "17": 43,
+    "18": 7,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "23": 17,
+    "255": 6,
+    "26": 139,
+    "3": 1336,
+    "4": 3,
+    "5": 21,
+    "7": 3,
+    "8": 94
+   },
+   "events_added": 159,
+   "events_added_pct": 1.59,
+   "events_kept": 10163,
+   "events_kept_pct": 1.87,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 2,
+   "revived_rules_firing_in_reference": 2,
+   "rules_firing": 192,
+   "rules_firing_pct": 81.01
+  },
+  "neo23x0+high": {
+   "alerts_kept": 2951,
+   "alerts_kept_pct": 48.89,
+   "alerts_recovered": 0,
+   "by_event_id": {
+    "1": 924,
+    "10": 2837,
+    "11": 272,
+    "12": 370,
+    "13": 3836,
+    "15": 19,
+    "17": 43,
+    "18": 7,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "255": 6,
+    "26": 139,
+    "3": 1336,
+    "4": 3,
+    "5": 21,
+    "7": 2,
+    "8": 94
+   },
+   "events_added": 141,
+   "events_added_pct": 1.41,
+   "events_kept": 10145,
+   "events_kept_pct": 1.87,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 0,
+   "revived_rules_firing_in_reference": 0,
+   "rules_firing": 190,
+   "rules_firing_pct": 80.17
+  },
+  "swift": {
+   "alerts_kept": 1383,
+   "alerts_kept_pct": 22.91,
+   "by_event_id": {
+    "1": 900,
+    "11": 269,
+    "12": 30,
+    "13": 429,
+    "17": 4,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "255": 6,
+    "3": 779,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "8": 94
+   },
+   "by_static_status": {
+    "covered": {
+     "alerts": 14,
+     "kept": 14,
+     "rules": 2
+    },
+    "dead": {
+     "alerts": 2305,
+     "kept": 0,
+     "rules": 36
+    },
+    "partial": {
+     "alerts": 3717,
+     "kept": 1369,
+     "rules": 199
+    }
+   },
+   "events_kept": 2772,
+   "events_kept_pct": 0.51,
+   "rules_firing": 172,
+   "rules_firing_pct": 72.57,
+   "validation": {
+    "covered_rules_losing_alerts": [],
+    "dead_rules_with_kept_alerts": []
+   }
+  },
+  "swift+all": {
+   "alerts_kept": 3523,
+   "alerts_kept_pct": 58.37,
+   "alerts_recovered": 2140,
+   "by_event_id": {
+    "1": 900,
+    "10": 5443,
+    "11": 269,
+    "12": 30,
+    "13": 431,
+    "17": 5,
+    "18": 3,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "23": 17,
+    "255": 6,
+    "26": 139,
+    "3": 779,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "7": 78558,
+    "8": 94
+   },
+   "events_added": 84163,
+   "events_added_pct": 3036.18,
+   "events_kept": 86935,
+   "events_kept_pct": 15.98,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 34,
+   "revived_rules_firing_in_reference": 34,
+   "rules_firing": 206,
+   "rules_firing_pct": 86.92
+  },
+  "swift+high": {
+   "alerts_kept": 1824,
+   "alerts_kept_pct": 30.22,
+   "alerts_recovered": 441,
+   "by_event_id": {
+    "1": 900,
+    "10": 3867,
+    "11": 269,
+    "12": 30,
+    "13": 431,
+    "17": 4,
+    "19": 4,
+    "2": 13,
+    "20": 4,
+    "21": 4,
+    "22": 211,
+    "255": 6,
+    "26": 139,
+    "3": 779,
+    "4": 3,
+    "5": 21,
+    "6": 1,
+    "7": 163,
+    "8": 94
+   },
+   "events_added": 4171,
+   "events_added_pct": 150.47,
+   "events_kept": 6943,
+   "events_kept_pct": 1.28,
+   "monotone_violations": 0,
+   "revived_rules_firing_after_patch": 15,
+   "revived_rules_firing_in_reference": 15,
+   "rules_firing": 191,
+   "rules_firing_pct": 80.59
+  }
+ },
+ "event_type_restored": {
+  "13": 16908,
+  "14": 1,
+  "17": 129,
+  "18": 505
+ },
+ "events": 543933,
+ "excluded_event_type_unknown": {
+  "12": 39394
+ },
+ "fields_outside_schema": {
+  "1": [
+   "ERROR_EVT_UNRESOLVED",
+   "type"
+  ],
+  "10": [
+   "ProcessId",
+   "type"
+  ],
+  "11": [
+   "type"
+  ],
+  "12": [
+   "type"
+  ],
+  "13": [
+   "ERROR_EVT_UNRESOLVED",
+   "type"
+  ],
+  "17": [
+   "type"
+  ],
+  "18": [
+   "type"
+  ],
+  "19": [
+   "type"
+  ],
+  "20": [
+   "type"
+  ],
+  "21": [
+   "type"
+  ],
+  "22": [
+   "type"
+  ],
+  "3": [
+   "type"
+  ],
+  "5": [
+   "type"
+  ],
+  "7": [
+   "ERROR_EVT_UNRESOLVED",
+   "type"
+  ],
+  "8": [
+   "ProcessId"
+  ],
+  "9": [
+   "type"
+  ]
+ },
+ "files": 124,
+ "other_channel_events": 236317,
+ "reference": {
+  "alert_events": 5542,
+  "alerts": 6036,
+  "rules_firing": 237
+ }
+}

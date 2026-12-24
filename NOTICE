@@ -1,0 +1,14 @@
+This repository contains only its own code, documentation and results. The data it analyses are fetched at
+pinned commits by scripts/fetch_data.sh and are not redistributed here:
+
+- SigmaHQ rules (https://github.com/SigmaHQ/sigma) - Detection Rule License (DRL) 1.1.
+- OTRF Security-Datasets (https://github.com/OTRF/Security-Datasets) - MIT License.
+- SwiftOnSecurity sysmon-config (https://github.com/SwiftOnSecurity/sysmon-config) - CC BY 4.0.
+- Neo23x0 sysmon-config (https://github.com/Neo23x0/sysmon-config), a fork of the above - CC BY 4.0.
+- ion-storm sysmon-config (https://github.com/ion-storm/sysmon-config) - LGPL-2.1.
+- olafhartong sysmon-modular (https://github.com/olafhartong/sysmon-modular) - MIT License.
+
+results/ and docs/ quote short identifiers and filter conditions of these configurations (element ids and condition
+texts) to report which rules block which detections, with attribution to the sources above. Patched configurations
+are generated locally (.cache/patches/, `blindspots check --patch`) and keep the original files' comments, including
+their licence and attribution headers.

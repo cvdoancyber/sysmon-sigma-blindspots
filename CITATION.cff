@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Blind spots from log configuration: which Sigma rules can never fire under a Sysmon configuration"
+message: "If you use this software or its results, please cite it."
+type: software
+authors:
+  - alias: cvdoancyber
+    email: cvdoan.cyber@gmail.com
+license: MIT
+version: 0.1.0
+date-released: 2026-12-24
+repository-code: "https://github.com/cvdoancyber/sysmon-sigma-blindspots"
+keywords: [SOC, SIEM, Sysmon, Sigma, detection engineering, static analysis, SAT, log coverage]

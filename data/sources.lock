@@ -1,0 +1,33 @@
+{
+ "sigma": {
+  "repo": "https://github.com/SigmaHQ/sigma.git",
+  "commit": "9860d0e7c7dff5cb1bc465b3fb4f0c9a781a1072",
+  "date": "2026-12-17",
+  "license": "Detection Rule License (DRL) 1.1"
+ },
+ "security_datasets": {
+  "repo": "https://github.com/OTRF/Security-Datasets.git",
+  "commit": "d9d40ef123d2c87d5d3df28c96bcab4f0faccc87",
+  "date": "2023-09-20",
+  "paths": ["datasets/atomic/windows/*/host/*", "datasets/atomic/windows/other/*"],
+  "license": "MIT"
+ },
+ "configs": [
+  {"name": "swift", "label": "SwiftOnSecurity", "repo": "https://github.com/SwiftOnSecurity/sysmon-config.git",
+   "commit": "1836897f12fbd6a0a473665ef6abc34a6b497e31", "date": "2021-10-16", "path": "sysmonconfig-export.xml",
+   "license": "CC BY 4.0"},
+  {"name": "neo23x0", "label": "Neo23x0 (fork)", "repo": "https://github.com/Neo23x0/sysmon-config.git",
+   "commit": "cfe23bfa6197adfb0c76a4a644fab2f82a5f562f", "date": "2026-01-21", "path": "sysmonconfig-export.xml",
+   "license": "CC BY 4.0 (fork of SwiftOnSecurity)"},
+  {"name": "ionstorm", "label": "ion-storm", "repo": "https://github.com/ion-storm/sysmon-config.git",
+   "commit": "94d353f219ce3c62ae01737c0b3d758631328dfa", "date": "2023-09-12", "path": "sysmonconfig-export.xml",
+   "license": "LGPL-2.1"},
+  {"name": "modular", "label": "sysmon-modular (balanced)", "repo": "https://github.com/olafhartong/sysmon-modular.git",
+   "commit": "a9ff298f6d228c181be71b213c73d111c6096f41", "date": "2023-09-20", "path": "sysmonconfig.xml",
+   "license": "MIT"},
+  {"name": "modular-excl", "label": "sysmon-modular (excludes only)",
+   "repo": "https://github.com/olafhartong/sysmon-modular.git",
+   "commit": "a9ff298f6d228c181be71b213c73d111c6096f41", "date": "2023-09-20",
+   "path": "sysmonconfig-excludes-only.xml", "license": "MIT"}
+ ]
+}

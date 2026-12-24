@@ -1,0 +1,870 @@
+{
+ "by_category": {
+  "create_remote_thread": 15,
+  "create_stream_hash": 9,
+  "dns_query": 29,
+  "driver_load": 10,
+  "file_change": 2,
+  "file_delete": 14,
+  "file_event": 221,
+  "file_executable_detected": 1,
+  "image_load": 126,
+  "network_connection": 61,
+  "pipe_created": 20,
+  "process_access": 29,
+  "process_creation": 1426,
+  "process_tampering": 1,
+  "raw_access_thread": 1,
+  "registry_add": 3,
+  "registry_delete": 10,
+  "registry_event": 40,
+  "registry_set": 227,
+  "sysmon": 4,
+  "sysmon_error": 1,
+  "sysmon_status": 1,
+  "wmi_event": 3
+ },
+ "by_level": {
+  "critical": 106,
+  "high": 1122,
+  "informational": 6,
+  "low": 132,
+  "medium": 888
+ },
+ "configs": {
+  "ionstorm": {
+   "blocking_exclusions": [
+    {
+     "element": "PipeEvent/exclude#1",
+     "rules": 2,
+     "text": "EventType is ConnectPipe"
+    },
+    {
+     "element": "ProcessAccess/exclude#7",
+     "rules": 2,
+     "text": "(CallTrace not begin with C:\\Windows\\SYSTEM32\\ntdll.dll AND CallTrace not begin with C:\\Windows\\SYSTEM32\\win32u.dll AND CallTrace not begin with C:\\Windows\\SYSTEM32\\wow64win.dll)"
+    },
+    {
+     "element": "DnsQuery/exclude#38",
+     "rules": 1,
+     "text": "QueryName end with .microsoft.com"
+    },
+    {
+     "element": "ProcessAccess/exclude#3",
+     "rules": 1,
+     "text": "(TargetImage image lsass.exe AND SourceImage excludes any C:\\Windows\\system32\\w32tm.exe;C:\\Windows\\System32\\ping.exe;C:\\Windows\\System32\\net.exe;C:\\Windows\\System32\\net1.exe;C:\\Windows\\SYSTEM32\\HOSTNAME.EXE;C:\\Programdata\\sysmon\\sysmon.exe;C:\\Programdata\\sysmon\\sysmon64.exe;C:\\Program Files\\Windows Defender\\MsMpEng.exe;C:\\Program Files (x86)\\BeAnywhere Support Express\\;C:\\Program Files (x86)\\CheckPoint\\;C:\\Program Files (x86)\\Common Files\\Intuit\\QuickBooks\\;C:\\Program Files (x86)\\Fortinet\\;C:\\Program Files (x86)\\Trend Micro\\;C:\\Program Files\\Adobe\\Adobe Creative Cloud Experience\\;C:\\Program Files\\CheckPoint\\;C:\\Program Files\\Fortinet\\;C:\\Program Files\\Realtek;C:\\Program Files\\Trend Micro\\;C:\\ProgramData\\Microsoft\\Windows Defender\\platform\\;C:\\Program Files (x86)\\Lenovo\\;snmpd.exe;taskmgr;:\\Windows\\System32\\smss.exe;:\\Windows\\system32\\wininit.exe;\\Bin\\FMS.exe;)"
+    }
+   ],
+   "by_category": {
+    "create_remote_thread": {
+     "partial": 15
+    },
+    "create_stream_hash": {
+     "partial": 9
+    },
+    "dns_query": {
+     "dead": 1,
+     "partial": 28
+    },
+    "driver_load": {
+     "covered": 1,
+     "partial": 9
+    },
+    "file_change": {
+     "partial": 2
+    },
+    "file_delete": {
+     "dead": 14
+    },
+    "file_event": {
+     "covered": 77,
+     "partial": 144
+    },
+    "file_executable_detected": {
+     "partial": 1
+    },
+    "image_load": {
+     "partial": 126
+    },
+    "network_connection": {
+     "partial": 61
+    },
+    "pipe_created": {
+     "dead": 2,
+     "partial": 18
+    },
+    "process_access": {
+     "dead": 3,
+     "partial": 26
+    },
+    "process_creation": {
+     "covered": 131,
+     "partial": 1295
+    },
+    "process_tampering": {
+     "partial": 1
+    },
+    "raw_access_thread": {
+     "dead": 1
+    },
+    "registry_add": {
+     "partial": 3
+    },
+    "registry_delete": {
+     "covered": 2,
+     "partial": 8
+    },
+    "registry_event": {
+     "covered": 7,
+     "partial": 33
+    },
+    "registry_set": {
+     "covered": 35,
+     "partial": 192
+    },
+    "sysmon": {
+     "covered": 1,
+     "dead": 2,
+     "partial": 1
+    },
+    "sysmon_error": {
+     "covered": 1
+    },
+    "sysmon_status": {
+     "covered": 1
+    },
+    "wmi_event": {
+     "partial": 3
+    }
+   },
+   "by_level": {
+    "critical": {
+     "covered": 17,
+     "dead": 1,
+     "partial": 88
+    },
+    "high": {
+     "covered": 145,
+     "dead": 7,
+     "partial": 970
+    },
+    "informational": {
+     "covered": 1,
+     "partial": 5
+    },
+    "low": {
+     "covered": 10,
+     "dead": 4,
+     "partial": 118
+    },
+    "medium": {
+     "covered": 83,
+     "dead": 11,
+     "partial": 794
+    }
+   },
+   "dead_causes": {
+    "disabled": 15,
+    "exclude": 6,
+    "include": 2,
+    "not-configured": 2
+   },
+   "elements": 2544,
+   "event_types": {
+    "ClipboardChange": "disabled",
+    "CreateRemoteThread": "include",
+    "DnsQuery": "include",
+    "DriverLoad": "include",
+    "FileBlockExecutable": "not-configured",
+    "FileBlockShredding": "not-configured",
+    "FileCreate": "include",
+    "FileCreateStreamHash": "include",
+    "FileCreateTime": "include",
+    "FileDelete": "disabled",
+    "FileDeleteDetected": "disabled",
+    "FileExecutableDetected": "include",
+    "ImageLoad": "include",
+    "NetworkConnect": "include",
+    "PipeEvent": "include",
+    "ProcessAccess": "include",
+    "ProcessCreate": "include",
+    "ProcessTampering": "include",
+    "ProcessTerminate": "include",
+    "RawAccessRead": "disabled",
+    "RegistryEvent": "include",
+    "WmiEvent": "include"
+   },
+   "inexact_rules": 109,
+   "partial_flags": {
+    "exposed": 279,
+    "gap": 509,
+    "gap+exposed": 1187
+   },
+   "schema": "4.90",
+   "status": {
+    "covered": 256,
+    "dead": 23,
+    "partial": 1975
+   }
+  },
+  "modular": {
+   "blocking_exclusions": [
+    {
+     "element": "RegistryEvent/exclude#32",
+     "rules": 3,
+     "text": "EventType is CreateKey"
+    },
+    {
+     "element": "DnsQuery/exclude#131",
+     "rules": 1,
+     "text": "QueryName end with .microsoft.com"
+    },
+    {
+     "element": "RegistryEvent/exclude#48",
+     "rules": 1,
+     "text": "TargetObject contains \\OpenWithProgids"
+    },
+    {
+     "element": "RegistryEvent/exclude#66",
+     "rules": 1,
+     "text": "TargetObject contains \\Control\\WMI\\Autologger\\"
+    }
+   ],
+   "by_category": {
+    "create_remote_thread": {
+     "partial": 15
+    },
+    "create_stream_hash": {
+     "covered": 1,
+     "partial": 8
+    },
+    "dns_query": {
+     "dead": 1,
+     "partial": 28
+    },
+    "driver_load": {
+     "partial": 10
+    },
+    "file_change": {
+     "partial": 2
+    },
+    "file_delete": {
+     "partial": 14
+    },
+    "file_event": {
+     "partial": 221
+    },
+    "file_executable_detected": {
+     "partial": 1
+    },
+    "image_load": {
+     "partial": 126
+    },
+    "network_connection": {
+     "partial": 61
+    },
+    "pipe_created": {
+     "partial": 20
+    },
+    "process_access": {
+     "partial": 29
+    },
+    "process_creation": {
+     "partial": 1426
+    },
+    "process_tampering": {
+     "partial": 1
+    },
+    "raw_access_thread": {
+     "dead": 1
+    },
+    "registry_add": {
+     "dead": 3
+    },
+    "registry_delete": {
+     "partial": 10
+    },
+    "registry_event": {
+     "partial": 40
+    },
+    "registry_set": {
+     "dead": 3,
+     "partial": 224
+    },
+    "sysmon": {
+     "covered": 1,
+     "dead": 2,
+     "partial": 1
+    },
+    "sysmon_error": {
+     "covered": 1
+    },
+    "sysmon_status": {
+     "covered": 1
+    },
+    "wmi_event": {
+     "partial": 3
+    }
+   },
+   "by_level": {
+    "critical": {
+     "partial": 106
+    },
+    "high": {
+     "covered": 3,
+     "dead": 6,
+     "partial": 1113
+    },
+    "informational": {
+     "partial": 6
+    },
+    "low": {
+     "dead": 2,
+     "partial": 130
+    },
+    "medium": {
+     "covered": 1,
+     "dead": 2,
+     "partial": 885
+    }
+   },
+   "dead_causes": {
+    "disabled": 3,
+    "exclude": 6,
+    "include": 1
+   },
+   "elements": 1624,
+   "event_types": {
+    "ClipboardChange": "disabled",
+    "CreateRemoteThread": "include",
+    "DnsQuery": "exclude-only",
+    "DriverLoad": "exclude-only",
+    "FileBlockExecutable": "disabled",
+    "FileBlockShredding": "disabled",
+    "FileCreate": "include",
+    "FileCreateStreamHash": "include",
+    "FileCreateTime": "include",
+    "FileDelete": "disabled",
+    "FileDeleteDetected": "include",
+    "FileExecutableDetected": "include",
+    "ImageLoad": "include",
+    "NetworkConnect": "include",
+    "PipeEvent": "include",
+    "ProcessAccess": "include",
+    "ProcessCreate": "include",
+    "ProcessTampering": "exclude-only",
+    "ProcessTerminate": "include",
+    "RawAccessRead": "disabled",
+    "RegistryEvent": "include",
+    "WmiEvent": "include"
+   },
+   "inexact_rules": 109,
+   "partial_flags": {
+    "exposed": 323,
+    "gap": 23,
+    "gap+exposed": 1880,
+    "gap+exposed+eid": 14
+   },
+   "schema": "4.90",
+   "status": {
+    "covered": 4,
+    "dead": 10,
+    "partial": 2240
+   }
+  },
+  "modular-excl": {
+   "blocking_exclusions": [
+    {
+     "element": "RegistryEvent/exclude#32",
+     "rules": 3,
+     "text": "EventType is CreateKey"
+    },
+    {
+     "element": "DnsQuery/exclude#131",
+     "rules": 1,
+     "text": "QueryName end with .microsoft.com"
+    },
+    {
+     "element": "RegistryEvent/exclude#48",
+     "rules": 1,
+     "text": "TargetObject contains \\OpenWithProgids"
+    },
+    {
+     "element": "RegistryEvent/exclude#66",
+     "rules": 1,
+     "text": "TargetObject contains \\Control\\WMI\\Autologger\\"
+    }
+   ],
+   "by_category": {
+    "create_remote_thread": {
+     "covered": 5,
+     "partial": 10
+    },
+    "create_stream_hash": {
+     "covered": 9
+    },
+    "dns_query": {
+     "dead": 1,
+     "partial": 28
+    },
+    "driver_load": {
+     "partial": 10
+    },
+    "file_change": {
+     "partial": 2
+    },
+    "file_delete": {
+     "partial": 14
+    },
+    "file_event": {
+     "partial": 221
+    },
+    "file_executable_detected": {
+     "covered": 1
+    },
+    "image_load": {
+     "covered": 5,
+     "partial": 121
+    },
+    "network_connection": {
+     "partial": 61
+    },
+    "pipe_created": {
+     "partial": 20
+    },
+    "process_access": {
+     "partial": 29
+    },
+    "process_creation": {
+     "partial": 1426
+    },
+    "process_tampering": {
+     "partial": 1
+    },
+    "raw_access_thread": {
+     "dead": 1
+    },
+    "registry_add": {
+     "dead": 3
+    },
+    "registry_delete": {
+     "partial": 10
+    },
+    "registry_event": {
+     "partial": 40
+    },
+    "registry_set": {
+     "dead": 2,
+     "partial": 225
+    },
+    "sysmon": {
+     "covered": 2,
+     "dead": 2
+    },
+    "sysmon_error": {
+     "covered": 1
+    },
+    "sysmon_status": {
+     "covered": 1
+    },
+    "wmi_event": {
+     "covered": 3
+    }
+   },
+   "by_level": {
+    "critical": {
+     "partial": 106
+    },
+    "high": {
+     "covered": 17,
+     "dead": 5,
+     "partial": 1100
+    },
+    "informational": {
+     "partial": 6
+    },
+    "low": {
+     "dead": 2,
+     "partial": 130
+    },
+    "medium": {
+     "covered": 10,
+     "dead": 2,
+     "partial": 876
+    }
+   },
+   "dead_causes": {
+    "disabled": 3,
+    "exclude": 6
+   },
+   "elements": 698,
+   "event_types": {
+    "ClipboardChange": "disabled",
+    "CreateRemoteThread": "exclude-only",
+    "DnsQuery": "exclude-only",
+    "DriverLoad": "exclude-only",
+    "FileBlockExecutable": "disabled",
+    "FileBlockShredding": "disabled",
+    "FileCreate": "exclude-only",
+    "FileCreateStreamHash": "exclude-only",
+    "FileCreateTime": "exclude-only",
+    "FileDelete": "disabled",
+    "FileDeleteDetected": "exclude-only",
+    "FileExecutableDetected": "exclude-only",
+    "ImageLoad": "exclude-only",
+    "NetworkConnect": "exclude-only",
+    "PipeEvent": "exclude-only",
+    "ProcessAccess": "exclude-only",
+    "ProcessCreate": "exclude-only",
+    "ProcessTampering": "exclude-only",
+    "ProcessTerminate": "disabled",
+    "RawAccessRead": "disabled",
+    "RegistryEvent": "exclude-only",
+    "WmiEvent": "exclude-only"
+   },
+   "inexact_rules": 109,
+   "partial_flags": {
+    "exposed": 2204,
+    "exposed+eid": 14
+   },
+   "schema": "4.90",
+   "status": {
+    "covered": 27,
+    "dead": 9,
+    "partial": 2218
+   }
+  },
+  "neo23x0": {
+   "blocking_exclusions": [
+    {
+     "element": "RegistryEvent/exclude#2",
+     "rules": 3,
+     "text": "EventType is CreateKey"
+    },
+    {
+     "element": "DnsQuery/exclude#14",
+     "rules": 1,
+     "text": "QueryName end with .microsoft.com"
+    },
+    {
+     "element": "RegistryEvent/exclude#11",
+     "rules": 1,
+     "text": "TargetObject contains \\Control\\WMI\\Autologger\\"
+    }
+   ],
+   "by_category": {
+    "create_remote_thread": {
+     "covered": 1,
+     "partial": 14
+    },
+    "create_stream_hash": {
+     "covered": 2,
+     "partial": 7
+    },
+    "dns_query": {
+     "dead": 1,
+     "partial": 28
+    },
+    "driver_load": {
+     "partial": 10
+    },
+    "file_change": {
+     "partial": 2
+    },
+    "file_delete": {
+     "dead": 14
+    },
+    "file_event": {
+     "covered": 1,
+     "partial": 220
+    },
+    "file_executable_detected": {
+     "partial": 1
+    },
+    "image_load": {
+     "covered": 1,
+     "dead": 8,
+     "partial": 117
+    },
+    "network_connection": {
+     "partial": 61
+    },
+    "pipe_created": {
+     "partial": 20
+    },
+    "process_access": {
+     "covered": 4,
+     "partial": 25
+    },
+    "process_creation": {
+     "partial": 1426
+    },
+    "process_tampering": {
+     "dead": 1
+    },
+    "raw_access_thread": {
+     "dead": 1
+    },
+    "registry_add": {
+     "dead": 3
+    },
+    "registry_delete": {
+     "partial": 10
+    },
+    "registry_event": {
+     "partial": 40
+    },
+    "registry_set": {
+     "dead": 1,
+     "partial": 226
+    },
+    "sysmon": {
+     "covered": 1,
+     "dead": 2,
+     "partial": 1
+    },
+    "sysmon_error": {
+     "covered": 1
+    },
+    "sysmon_status": {
+     "covered": 1
+    },
+    "wmi_event": {
+     "covered": 3
+    }
+   },
+   "by_level": {
+    "critical": {
+     "dead": 1,
+     "partial": 105
+    },
+    "high": {
+     "covered": 11,
+     "dead": 12,
+     "partial": 1099
+    },
+    "informational": {
+     "partial": 6
+    },
+    "low": {
+     "dead": 5,
+     "partial": 127
+    },
+    "medium": {
+     "covered": 4,
+     "dead": 13,
+     "partial": 871
+    }
+   },
+   "dead_causes": {
+    "disabled": 1,
+    "exclude": 5,
+    "include": 8,
+    "not-configured": 17
+   },
+   "elements": 2619,
+   "event_types": {
+    "ClipboardChange": "not-configured",
+    "CreateRemoteThread": "exclude-only",
+    "DnsQuery": "exclude-only",
+    "DriverLoad": "include",
+    "FileBlockExecutable": "not-configured",
+    "FileBlockShredding": "not-configured",
+    "FileCreate": "include",
+    "FileCreateStreamHash": "include",
+    "FileCreateTime": "include",
+    "FileDelete": "not-configured",
+    "FileDeleteDetected": "not-configured",
+    "FileExecutableDetected": "include",
+    "ImageLoad": "include",
+    "NetworkConnect": "include",
+    "PipeEvent": "include",
+    "ProcessAccess": "include",
+    "ProcessCreate": "exclude-only",
+    "ProcessTampering": "not-configured",
+    "ProcessTerminate": "include",
+    "RawAccessRead": "disabled",
+    "RegistryEvent": "include",
+    "WmiEvent": "exclude-only"
+   },
+   "inexact_rules": 109,
+   "partial_flags": {
+    "exposed": 1641,
+    "gap": 148,
+    "gap+exposed": 419
+   },
+   "schema": "4.90",
+   "status": {
+    "covered": 15,
+    "dead": 31,
+    "partial": 2208
+   }
+  },
+  "swift": {
+   "blocking_exclusions": [
+    {
+     "element": "RegistryEvent/exclude#2",
+     "rules": 3,
+     "text": "EventType is CreateKey"
+    },
+    {
+     "element": "DnsQuery/exclude#13",
+     "rules": 1,
+     "text": "QueryName end with .microsoft.com"
+    },
+    {
+     "element": "RegistryEvent/exclude#11",
+     "rules": 1,
+     "text": "TargetObject contains \\Control\\WMI\\Autologger\\"
+    }
+   ],
+   "by_category": {
+    "create_remote_thread": {
+     "covered": 1,
+     "partial": 14
+    },
+    "create_stream_hash": {
+     "partial": 9
+    },
+    "dns_query": {
+     "dead": 1,
+     "partial": 28
+    },
+    "driver_load": {
+     "partial": 10
+    },
+    "file_change": {
+     "partial": 2
+    },
+    "file_delete": {
+     "dead": 14
+    },
+    "file_event": {
+     "covered": 1,
+     "partial": 220
+    },
+    "file_executable_detected": {
+     "dead": 1
+    },
+    "image_load": {
+     "dead": 126
+    },
+    "network_connection": {
+     "partial": 61
+    },
+    "pipe_created": {
+     "covered": 5,
+     "dead": 4,
+     "partial": 11
+    },
+    "process_access": {
+     "dead": 29
+    },
+    "process_creation": {
+     "partial": 1426
+    },
+    "process_tampering": {
+     "dead": 1
+    },
+    "raw_access_thread": {
+     "dead": 1
+    },
+    "registry_add": {
+     "dead": 3
+    },
+    "registry_delete": {
+     "partial": 10
+    },
+    "registry_event": {
+     "partial": 40
+    },
+    "registry_set": {
+     "dead": 1,
+     "partial": 226
+    },
+    "sysmon": {
+     "covered": 1,
+     "dead": 3
+    },
+    "sysmon_error": {
+     "covered": 1
+    },
+    "sysmon_status": {
+     "covered": 1
+    },
+    "wmi_event": {
+     "covered": 3
+    }
+   },
+   "by_level": {
+    "critical": {
+     "covered": 2,
+     "dead": 4,
+     "partial": 100
+    },
+    "high": {
+     "covered": 6,
+     "dead": 85,
+     "partial": 1031
+    },
+    "informational": {
+     "dead": 1,
+     "partial": 5
+    },
+    "low": {
+     "dead": 18,
+     "partial": 114
+    },
+    "medium": {
+     "covered": 5,
+     "dead": 76,
+     "partial": 807
+    }
+   },
+   "dead_causes": {
+    "disabled": 156,
+    "exclude": 5,
+    "include": 4,
+    "not-configured": 19
+   },
+   "elements": 724,
+   "event_types": {
+    "ClipboardChange": "not-configured",
+    "CreateRemoteThread": "exclude-only",
+    "DnsQuery": "exclude-only",
+    "DriverLoad": "exclude-only",
+    "FileBlockExecutable": "not-configured",
+    "FileBlockShredding": "not-configured",
+    "FileCreate": "include",
+    "FileCreateStreamHash": "include",
+    "FileCreateTime": "include",
+    "FileDelete": "not-configured",
+    "FileDeleteDetected": "not-configured",
+    "FileExecutableDetected": "not-configured",
+    "ImageLoad": "disabled",
+    "NetworkConnect": "include",
+    "PipeEvent": "include",
+    "ProcessAccess": "disabled",
+    "ProcessCreate": "exclude-only",
+    "ProcessTampering": "not-configured",
+    "ProcessTerminate": "include",
+    "RawAccessRead": "disabled",
+    "RegistryEvent": "include",
+    "WmiEvent": "exclude-only"
+   },
+   "inexact_rules": 109,
+   "partial_flags": {
+    "exposed": 1610,
+    "gap": 20,
+    "gap+exposed": 427
+   },
+   "schema": "4.50",
+   "status": {
+    "covered": 13,
+    "dead": 184,
+    "partial": 2057
+   }
+  }
+ },
+ "rules": 2254
+}

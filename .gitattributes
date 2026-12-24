@@ -1,0 +1,4 @@
+results/*.json linguist-generated
+results/*.csv linguist-generated
+docs/RESULTS.md linguist-generated
+docs/PATCHES.md linguist-generated

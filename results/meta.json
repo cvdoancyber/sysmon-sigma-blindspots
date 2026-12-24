@@ -1,0 +1,56 @@
+{
+ "configs": {
+  "ionstorm": {
+   "commit": "94d353f219ce3c62ae01737c0b3d758631328dfa",
+   "label": "ion-storm",
+   "license": "LGPL-2.1",
+   "path": "sysmonconfig-export.xml",
+   "repo": "https://github.com/ion-storm/sysmon-config.git"
+  },
+  "modular": {
+   "commit": "a9ff298f6d228c181be71b213c73d111c6096f41",
+   "label": "sysmon-modular (balanced)",
+   "license": "MIT",
+   "path": "sysmonconfig.xml",
+   "repo": "https://github.com/olafhartong/sysmon-modular.git"
+  },
+  "modular-excl": {
+   "commit": "a9ff298f6d228c181be71b213c73d111c6096f41",
+   "label": "sysmon-modular (excludes only)",
+   "license": "MIT",
+   "path": "sysmonconfig-excludes-only.xml",
+   "repo": "https://github.com/olafhartong/sysmon-modular.git"
+  },
+  "neo23x0": {
+   "commit": "cfe23bfa6197adfb0c76a4a644fab2f82a5f562f",
+   "label": "Neo23x0 (fork)",
+   "license": "CC BY 4.0 (fork of SwiftOnSecurity)",
+   "path": "sysmonconfig-export.xml",
+   "repo": "https://github.com/Neo23x0/sysmon-config.git"
+  },
+  "swift": {
+   "commit": "1836897f12fbd6a0a473665ef6abc34a6b497e31",
+   "label": "SwiftOnSecurity",
+   "license": "CC BY 4.0",
+   "path": "sysmonconfig-export.xml",
+   "repo": "https://github.com/SwiftOnSecurity/sysmon-config.git"
+  }
+ },
+ "security_datasets": "d9d40ef123d2c87d5d3df28c96bcab4f0faccc87",
+ "sigma": "9860d0e7c7dff5cb1bc465b3fb4f0c9a781a1072",
+ "skipped_files": {
+  "logsource": 31,
+  "placeholder": 2
+ },
+ "sysmon_rules": 2254,
+ "unfiltered_event_ids": [
+  4,
+  16,
+  255
+ ],
+ "versions": {
+  "pySigma": "2.4.0",
+  "python": "3.13",
+  "z3-solver": "4.15.4.0"
+ }
+}
